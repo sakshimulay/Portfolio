@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Sakshi Mulay – Portfolio</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:sans-serif;background:#0b0f1a;color:#e8eaf0;line-height:1.7}
+a{color:#7dd3fc;text-decoration:none}
+nav{position:fixed;top:0;width:100%;background:#0b0f1acc;padding:14px 40px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #7dd3fc22;z-index:999}
+nav span{color:#7dd3fc;font-size:1.1rem;font-weight:600}
+nav div{display:flex;gap:24px}
+nav a{color:#8b9ab5;font-size:.85rem}
+nav a:hover{color:#7dd3fc}
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:80px 20px}
+.hero small{color:#7dd3fc;letter-spacing:.15em;text-transform:uppercase;font-size:.8rem}
+.hero h1{font-size:clamp(2.5rem,7vw,5rem);color:#fff;margin:16px 0}
+.hero h1 span{color:#7dd3fc}
+.hero p{color:#8b9ab5;max-width:520px;margin-bottom:32px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.btn{padding:11px 26px;border-radius:40px;font-size:.9rem;font-weight:600}
+.btn-fill{background:#7dd3fc;color:#0b0f1a}
+.btn-out{border:1px solid #7dd3fc33;color:#e8eaf0}
+section{max-width:880px;margin:0 auto;padding:80px 20px}
+h2{font-size:clamp(1.6rem,3.5vw,2.4rem);color:#fff;margin-bottom:36px}
+.lbl{color:#7dd3fc;font-size:.72rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;margin-bottom:8px}
+.card{background:#131929;border:1px solid #7dd3fc1f;border-radius:12px;padding:22px 26px}
+.card:hover{background:#1a2236}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.muted{color:#8b9ab5;font-size:.95rem}
+.muted p+p{margin-top:12px}
+.stats{display:flex;flex-direction:column;gap:14px}
+.val{font-size:1.5rem;font-weight:600;color:#7dd3fc}
+.sub{font-size:.8rem;color:#8b9ab5}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.pill{background:#131929;border:1px solid #7dd3fc1f;border-radius:40px;padding:8px 16px;font-size:.82rem}
+.pill:hover{border-color:#7dd3fc;color:#7dd3fc}
+.pill.s{border-color:#a78bfa33}
+.pill.s:hover{border-color:#a78bfa;color:#a78bfa}
+.slbl{color:#8b9ab5;font-size:.72rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;margin:24px 0 0}
+.timeline{display:flex;flex-direction:column;gap:16px}
+.edu{border-left:3px solid #7dd3fc}
+.yr{color:#7dd3fc;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px}
+.edu h3{color:#fff;font-size:.95rem;font-weight:600;margin-bottom:2px}
+.sch{color:#8b9ab5;font-size:.85rem;margin-bottom:6px}
+.badge{background:#7dd3fc18;color:#7dd3fc;font-size:.78rem;font-weight:600;padding:3px 10px;border-radius:20px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tag{background:#a78bfa18;color:#a78bfa;font-size:.75rem;font-weight:600;padding:4px 10px;border-radius:20px}
+.cert-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cert{display:flex;align-items:center;gap:14px}
+.icon{width:38px;height:38px;border-radius:10px;background:#7dd3fc18;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.icon svg{width:18px;height:18px;fill:#7dd3fc}
+.cn{font-size:.88rem;font-weight:600;color:#fff}
+.co{font-size:.76rem;color:#8b9ab5}
+.extra{display:flex;flex-direction:column;gap:10px;margin-top:12px}
+.xi{background:#131929;border:1px solid #7dd3fc1f;border-left:3px solid #a78bfa;border-radius:12px;padding:14px 18px;font-size:.88rem;color:#8b9ab5}
+.xi strong{color:#e8eaf0}
+.cbox{background:#131929;border:1px solid #7dd3fc1f;border-radius:12px;padding:32px}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ci{display:flex;align-items:center;gap:10px;padding:12px 16px;background:#0b0f1a;border:1px solid #7dd3fc1f;border-radius:10px;font-size:.85rem;color:#e8eaf0}
+.ci:hover{border-color:#7dd3fc}
+.ci svg{width:17px;height:17px;fill:#7dd3fc;flex-shrink:0}
+footer{text-align:center;padding:28px;border-top:1px solid #7dd3fc1f;color:#8b9ab5;font-size:.82rem}
+@media(max-width:600px){nav{padding:12px 16px}nav div{gap:14px}.grid2,.cert-grid,.cgrid{grid-template-columns:1fr}section{padding:60px 16px}}
+</style>
+</head>
+<body>
+
+<nav>
+  <span>Sakshi Mulay</span>
+  <div>
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a>
+    <a href="#projects">Projects</a><a href="#certifications">Certs</a><a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <small>Computer Engineering Student</small>
+  <h1>Sakshi<br><span>Shivaji Mulay</span></h1>
+  <p>Passionate about programming, problem-solving, and learning new technologies. Currently pursuing BTech CSE at MIT Academy of Engineering, Pune.</p>
+  <div class="btns">
+    <a href="https://drive.google.com/file/d/1nvSSZuCuuxk09EGA-_ZeMDseVAvorndw/view?usp=sharing" target="_blank" class="btn btn-fill">Download Resume</a>
+    <a href="#contact" class="btn btn-out">Get in Touch</a>
+  </div>
+</div>
+
+<section id="about">
+  <p class="lbl">01 — About</p>
+  <h2>Who I Am</h2>
+  <div class="grid2">
+    <div class="muted">
+      <p>I'm a motivated first-year Engineering student at MIT Academy of Engineering, eager to apply academic knowledge and develop practical skills.</p>
+      <p>Hands-on experience with Python, C/C++, HTML and CSS. I enjoy building projects that solve real-world problems.</p>
+      <p>Fluent in English, Hindi, and Marathi with strong communication and teamwork skills.</p>
+    </div>
+    <div class="stats">
+      <div class="card"><div class="val">8.25</div><div class="sub">Current CGPA — Semester I</div></div>
+      <div class="card"><div class="val">84.33%</div><div class="sub">HSC Score — Maharashtra State Board</div></div>
+      <div class="card"><div class="val">94.40%</div><div class="sub">SSC Score — AES Bhingar High School</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <p class="lbl">02 — Skills</p>
+  <h2>What I Know</h2>
+  <p class="slbl">Technical</p>
+  <div class="pills">
+    <span class="pill">C</span><span class="pill">C++</span><span class="pill">Python</span>
+    <span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">Pandas</span>
+  </div>
+  <p class="slbl">Soft Skills</p>
+  <div class="pills">
+    <span class="pill s">Communication</span><span class="pill s">Teamwork</span><span class="pill s">Time Management</span>
+    <span class="pill s">Problem-Solving</span><span class="pill s">Adaptability</span><span class="pill s">Analytical</span>
+  </div>
+  <p class="slbl">Languages</p>
+  <div class="pills">
+    <span class="pill">English</span><span class="pill">Hindi</span><span class="pill">Marathi</span>
+  </div>
+</section>
+
+<section id="education">
+  <p class="lbl">03 — Education</p>
+  <h2>My Academic Journey</h2>
+  <div class="timeline">
+    <div class="card edu">
+      <div class="yr">2025 – Present</div>
+      <h3>BTech – Computer Science &amp; Engineering</h3>
+      <div class="sch">MIT Academy of Engineering, Pune, Maharashtra</div>
+      <span class="badge">CGPA: 8.25 / 10.00 (Semester I)</span>
+    </div>
+    <div class="card edu">
+      <div class="yr">Completed Feb 2024</div>
+      <h3>HSC – Science</h3>
+      <div class="sch">Residential Junior College, Pune, Maharashtra</div>
+      <span class="badge">84.33% — Maharashtra State Board</span>
+    </div>
+    <div class="card edu">
+      <div class="yr">2022</div>
+      <h3>SSC</h3>
+      <div class="sch">AES Bhingar High School, Ahilyanagar</div>
+      <span class="badge">94.40%</span>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <p class="lbl">04 — Projects</p>
+  <h2>Things I've Built</h2>
+  <div class="card">
+    <h3 style="color:#fff;font-size:1.1rem;font-weight:600;margin-bottom:10px">Student Self-Service Portal</h3>
+    <p class="muted">Designed a multi-user portal using design thinking principles. Supports students, teachers, parents, and admins with attendance tracking, results, fee payment, academic requests, and a parent dashboard — aiming to improve communication and academic management.</p>
+    <div class="tags">
+      <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Python</span>
+      <span class="tag">Design Thinking</span><span class="tag">Multi-User System</span>
+    </div>
+  </div>
+</section>
+
+<section id="certifications">
+  <p class="lbl">05 — Certifications</p>
+  <h2>Credentials</h2>
+  <div class="cert-grid">
+    <a href="https://www.credly.com/users/sakshi-mulay" target="_blank" class="card cert">
+      <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      <div><div class="cn">Python Essentials 1</div><div class="co">Cisco Netacad — March 2026</div></div>
+    </a>
+    <a href="https://www.credly.com/users/sakshi-mulay" target="_blank" class="card cert">
+      <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      <div><div class="cn">Python Essentials 2</div><div class="co">Cisco Netacad — April 2026</div></div>
+    </a>
+    <div class="card cert">
+      <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      <div><div class="cn">AI for Students Workshop</div><div class="co">NxtWave</div></div>
+    </div>
+  </div>
+
+  <p class="lbl" style="margin-top:40px">Extra-Curricular</p>
+  <div class="extra">
+    <div class="xi"><strong>Techsprint Hackathon</strong> — GDG MITAOE Club, 2026</div>
+    <div class="xi"><strong>Prompt Wars Competition</strong> — ASSCET MITAOE Club, 2025</div>
+    <div class="xi"><strong>Road Safety Patrol (RSP)</strong> — Active Member during 10th grade</div>
+  </div>
+</section>
+
+<section id="contact">
+  <p class="lbl">06 — Contact</p>
+  <h2>Let's Connect</h2>
+  <div class="cbox">
+    <div class="cgrid">
+      <a class="ci" href="mailto:sakshimulay02@gmail.com"><svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>sakshimulay02@gmail.com</a>
+      <a class="ci" href="tel:+919975946423"><svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1C10.61 21 3 13.39 3 4c0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.24 1.02l-2.21 2.2z"/></svg>+91 9975946423</a>
+      <a class="ci" href="https://github.com/sakshimulay" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.484 2 12.021c0 4.428 2.865 8.184 6.839 9.504.5.09.682-.217.682-.482 0-.237-.009-.868-.013-1.703-2.782.605-3.369-1.342-3.369-1.342-.454-1.154-1.11-1.462-1.11-1.462-.908-.62.069-.607.069-.607 1.003.07 1.531 1.032 1.531 1.032.892 1.529 2.341 1.088 2.91.833.091-.646.35-1.086.635-1.337-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.026 2.747-1.026.546 1.378.202 2.397.1 2.65.64.7 1.028 1.595 1.028 2.688 0 3.847-2.338 4.695-4.566 4.944.359.309.678.919.678 1.852 0 1.335-.012 2.415-.012 2.743 0 .267.18.576.688.479C19.138 20.2 22 16.447 22 12.021 22 6.484 17.523 2 12 2z"/></svg>github.com/sakshimulay</a>
+      <a class="ci" href="https://www.linkedin.com/in/sakshi-mulay/" target="_blank"><svg viewBox="0 0 24 24"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57A1.46 1.46 0 0 1 14.38 12.11A1.46 1.46 0 0 1 15.84 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg>linkedin.com/in/sakshi-mulay</a>
+    </div>
+    <div style="margin-top:20px">
+      <a href="https://www.credly.com/users/sakshi-mulay" target="_blank" class="btn btn-fill" style="font-size:.83rem;padding:10px 20px">View Credly Profile</a>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Sakshi Shivaji Mulay · Pune, Maharashtra</footer>
+</body>
+</html>
